@@ -100,6 +100,7 @@ target_link_libraries(mathplot_modules OpenGL::GL Freetype::Freetype glfw glad m
 # The sample is compiled from a single c++ file
 add_executable(prog1 prog1.cpp)
 
+target_include_directories(prog1 AFTER PRIVATE  ${MPLOT_SOURCE_DIR}) # Makes #include <mplot/Visual.hpp> possible
 # Link our internal library mathplot_modules
 target_link_libraries(prog1 mathplot_modules)
 

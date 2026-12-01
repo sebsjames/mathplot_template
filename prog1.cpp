@@ -5,10 +5,11 @@
 #include <stdexcept>
 #include <memory>
 
+#include <mplot/Visual.hpp>  // mplot::Visual - the scene class
+
 import sm.vec;               // sm::vec - a static-sized vector (like std::array) with maths
 import sm.vvec;              // sm::vvec - a dynamic vector (like std::vector) with maths
 
-import mplot.visual;         // mplot::Visual - the scene class
 import mplot.graphvisual;    // mplot::GraphVisual - the 2D graph class
 import mplot.datasetstyle;   // mplot::DatasetStyle - setting style attributes for graphs
 import mplot.colour;         // access to mplot::colour namespace
