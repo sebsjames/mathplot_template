@@ -1,5 +1,6 @@
 {
     "name": "mathplot-template",
+    "builtin-baseline": "fc552522c802fb725096eae0db11a108133b08e7",
     "dependencies": [
         {
           "name": "freeglut",
