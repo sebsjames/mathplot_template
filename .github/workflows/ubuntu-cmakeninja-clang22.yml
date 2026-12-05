@@ -3,10 +3,7 @@ on:
   push:
     branches: [ "main" ]
     paths-ignore:
-      - 'docs/**'
       - 'README**'
-      - 'examples/screenshots/**'
-      - 'examples/docs/**'
   pull_request:
     branches: [ "main" ]
 
@@ -28,4 +25,3 @@ jobs:
         rm LLVM-22.1.2-Linux-X64.tar.xz
       CC: /opt/llvm/LLVM-22.1.2-Linux-X64/bin/clang
       CXX: /opt/llvm/LLVM-22.1.2-Linux-X64/bin/clang++
-      WX_PACKAGE: libwxgtk3.2-dev

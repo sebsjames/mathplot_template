@@ -3,10 +3,7 @@ on:
   push:
     branches: [ "main" ]
     paths-ignore:
-      - 'docs/**'
       - 'README**'
-      - 'examples/screenshots/**'
-      - 'examples/docs/**'
   pull_request:
     branches: [ "main" ]
 
@@ -24,4 +21,3 @@ jobs:
       CC: gcc-16
       CXX: g++-16
       CMAKE_CXX_FLAGS: -static-libstdc++
-      WX_PACKAGE: libwxgtk3.2-dev
