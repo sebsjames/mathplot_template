@@ -87,8 +87,8 @@ set(MY_MATHPLOT_MODULES
 )
 # De-duplicate the list
 list(REMOVE_DUPLICATES MY_MATHPLOT_MODULES)
-# Add a library called mathplot_modules
-add_library(mathplot_modules SHARED)
+# Add a library called mathplot_modules (STATIC or SHARED)
+add_library(mathplot_modules STATIC)
 # Attach the list of modules to the library
 target_sources(mathplot_modules
   PUBLIC FILE_SET CXX_MODULES BASE_DIRS ${PROJECT_SOURCE_DIR}
