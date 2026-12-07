@@ -38,6 +38,7 @@ jobs:
         brew install gh
 
     - name: Install dependencies
+      # Add hdf5 if your program needs it (does it use sm::hdfdata from sebsjames/maths_hdf?)
       run: |
         brew install libomp glfw llvm
 
