@@ -1,6 +1,6 @@
 # mathplot_template
 
-![Windows 25 build test](https://github.com/%40me/mathplot_template/actions/workflows/windows-cmakevstudio-2025.yml/badge.svg)
+![Windows 25 build test](https://github.com/@me/mathplot_template/actions/workflows/windows-cmakevstudio-2025.yml/badge.svg)
 ![Mac OS homebrew clang build test](https://github.com/sebsjames/mathplot_template/actions/workflows/mac-cmakeninja-clang.yml/badge.svg)
 ![Ubuntu clang 20 build test](https://github.com/sebsjames/mathplot_template/actions/workflows/ubuntu-cmakeninja-clang20.yml/badge.svg)
 ![Ubuntu clang 22 build test](https://github.com/sebsjames/mathplot_template/actions/workflows/ubuntu-cmakeninja-clang22.yml/badge.svg)
